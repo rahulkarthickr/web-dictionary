@@ -1,0 +1,45 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Dictionary </title>
+</head>
+<body>
+    <div class="theme-toggle">
+        <button id="theme-button">🌙 Dark Mode</button>
+    </div>
+    <div class="wrapper">
+        <header> English Dictionary </header>
+        <div class="search">
+          <input type="text" placeholder="Search a word" required spellcheck="false">
+          <i class="fas fa-search"></i>
+        </div>
+        <p class="info-text">Type any existing word and press enter to get the meaning, example, synonyms, etc.</p>
+        <ul>
+          <li class="word">
+            <div class="details">
+              <p></p>
+              <span></span>
+            </div>
+          </li>
+          <div class="content">
+            <li class="meaning">
+              <div class="details">
+                <p>Meaning</p>
+                <span></span>
+              </div>
+            </li>
+            <li class="example">
+              <div class="details">
+                <p>Example</p>
+                <span></span>
+              </div>
+            </li>
+          </div>
+        </ul>
+      </div>
+    <script src="./script.js"></script>
+</body>
+</html>
